@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e5f76">
+  <title>GESTÃO — Entregador</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="icon" href="icone.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  <div class="ent">
+    <header class="ent-topo">
+      <span style="font-size:1.5rem">🛵</span>
+      <div><b id="nome">Entregador</b><br><small style="opacity:.8">Canal do entregador</small></div>
+      <span class="espaco"></span>
+      <button id="atualizar">⟳</button>
+      <button id="sair">Sair</button>
+    </header>
+
+    <section class="ent-sec">
+      <div class="gps" id="gps">
+        <div><b id="gps-tit">Localização desligada</b><small id="gps-info">Ligue para o cliente acompanhar a entrega em tempo real.</small></div>
+        <label class="chave"><input type="checkbox" id="gps-chave"><span></span></label>
+      </div>
+    </section>
+
+    <section class="ent-sec" style="padding-top:0">
+      <form class="codigo-box" id="form-codigo">
+        <input name="codigo" placeholder="Código da encomenda" autocomplete="off" required>
+        <button class="btn primario">Iniciar</button>
+      </form>
+      <small class="cinza">Digite o código da etiqueta para colocar a encomenda “em entrega”.</small>
+    </section>
+
+    <section class="ent-sec" style="padding-top:0">
+      <div id="mapa" class="mapa" style="height:240px"></div>
+    </section>
+
+    <section class="ent-sec bloco-ent" id="listas" style="padding-top:0"></section>
+  </div>
+  <script type="module" src="js/entregador.js"></script>
+</body>
+</html>

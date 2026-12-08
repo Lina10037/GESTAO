@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e5f76">
+  <title>GESTÃO — Entrar</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icone.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login-pagina">
+    <section class="login-lado">
+      <div>
+        <h1 id="nome-empresa">GESTÃO</h1>
+        <p id="sub-empresa">ERP • CRM • Produção • Expedição</p>
+      </div>
+      <p>Pedidos, produção, almoxarifado, compras, clientes e entregas com rastreio em tempo real — tudo num só lugar, no computador e no celular.</p>
+      <small class="rodape">Área restrita. O rastreio de encomendas é público.</small>
+    </section>
+
+    <section class="login-form">
+      <div class="login-caixa">
+        <div class="abas" id="abas">
+          <button data-canal="equipe" class="ativo">👥 Equipe</button>
+          <button data-canal="entregador">🛵 Entregador</button>
+        </div>
+
+        <h2 id="titulo-login">Entrar no sistema</h2>
+        <p class="cinza" id="dica-login">Use seu nome de usuário ou e-mail.</p>
+
+        <form id="form-senha">
+          <input name="login" placeholder="Usuário ou e-mail" autocomplete="username" required>
+          <input name="senha" type="password" placeholder="Senha" autocomplete="current-password" required>
+          <button class="btn primario grande" type="submit">Entrar</button>
+          <button class="link" type="button" id="btn-magico">Entrar com link no e-mail (sem senha)</button>
+        </form>
+
+        <form id="form-magico" hidden>
+          <input name="email" type="email" placeholder="Seu e-mail cadastrado" required>
+          <button class="btn primario grande" type="submit">Enviar link de acesso</button>
+          <button class="link" type="button" id="btn-voltar">Voltar para usuário e senha</button>
+        </form>
+
+        <div class="rastreio-chamada">
+          <span style="font-size:1.8rem">📍</span>
+          <div style="flex:1"><b>Cliente?</b><br><span class="cinza">Acompanhe sua encomenda pelo código.</span></div>
+          <a class="btn" href="rastreio.html">Rastrear</a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "GESTÃO",
+  "short_name": "GESTÃO",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0e5f76",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

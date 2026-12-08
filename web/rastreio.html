@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e5f76">
+  <title>Rastrear encomenda</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="icon" href="icone.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  <header class="rast-topo">
+    <h1>📍 Rastrear encomenda</h1>
+    <p style="opacity:.85;margin:0" id="empresa"></p>
+  </header>
+  <main class="rast-caixa">
+    <div class="cartao">
+      <form class="rast-busca" id="form">
+        <input name="codigo" placeholder="Cole aqui o código (ex.: GT7K2M9QXA)" autocomplete="off" required>
+        <button class="btn primario">Buscar</button>
+      </form>
+      <small class="cinza">Válido apenas para entregas feitas pela nossa equipe.</small>
+    </div>
+    <div id="resultado" style="margin-top:1rem"></div>
+    <p style="text-align:center;margin-top:2rem"><a href="index.html">Área restrita</a></p>
+  </main>
+  <script type="module" src="js/rastreio.js"></script>
+</body>
+</html>
